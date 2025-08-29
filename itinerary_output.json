@@ -1,0 +1,64 @@
+{
+  "costs": {
+    "total_cost": 27058.31,
+    "cost_per_person": 27058.31,
+    "breakdown": {
+      "Transport": 18958.31,
+      "Accommodation": 5000.0,
+      "Food": 2400.0,
+      "Activities": 700.0
+    }
+  },
+  "itinerary": {
+    "route": [
+      "Itanagar",
+      "Ziro Valley",
+      "Bomdila Monastery",
+      "Tawang Monastery",
+      "Tawang War Memorial",
+      "Gorsam Chorten",
+      "Bhalukpong",
+      "Itanagar"
+    ],
+    "total_days": 3,
+    "total_distance_km": 1263.8875999999998,
+    "daily_plan": {
+      "Day 1": {
+        "stops": [
+          "Itanagar",
+          "Ziro Valley",
+          "Bomdila Monastery"
+        ],
+        "travel_time_hr": 6.374805555555556
+      },
+      "Day 2": {
+        "stops": [
+          "Bomdila Monastery",
+          "Tawang Monastery",
+          "Tawang War Memorial",
+          "Gorsam Chorten"
+        ],
+        "travel_time_hr": 3.774222222222222
+      },
+      "Day 3": {
+        "stops": [
+          "Gorsam Chorten",
+          "Bhalukpong",
+          "Itanagar"
+        ],
+        "travel_time_hr": 7.072222222222223
+      }
+    },
+    "suggested_stays_per_location": {
+      "Bomdila Monastery": [
+        {
+          "name": "Hotel Seagull",
+          "latitude": 27.2544,
+          "longitude": 92.4103,
+          "avg_price": 1800
+        }
+      ],
+      "Gorsam Chorten": []
+    }
+  }
+}
